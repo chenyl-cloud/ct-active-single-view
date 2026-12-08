@@ -1,0 +1,256 @@
+{
+  "ta": {
+    "measured": {
+      "threshold": -0.04985797330789432,
+      "halfwidth": 0.022655540293367474,
+      "counts": {
+        "hole": 80,
+        "material": 3
+      },
+      "class_discs": {
+        "hole": [
+          "tc",
+          "td"
+        ],
+        "material": [
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.3249475890985325,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.1016420902698143,
+      "halfwidth": 0.014679931707076134,
+      "counts": {
+        "hole": 28,
+        "material": 1
+      },
+      "class_discs": {
+        "hole": [
+          "tc",
+          "td"
+        ],
+        "material": [
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.18055555555555555,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "tb": {
+    "measured": {
+      "threshold": 0.050199140000081854,
+      "halfwidth": 0.04032167146601795,
+      "counts": {
+        "hole": 112,
+        "material": 7
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.33259448520847895,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.011046451047151518,
+      "halfwidth": 0.005407780675516794,
+      "counts": {
+        "hole": 37,
+        "material": 2
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.2796296296296296,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "tc": {
+    "measured": {
+      "threshold": 0.0,
+      "halfwidth": 0.011930594782625014,
+      "counts": {
+        "hole": 59,
+        "material": 4
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "td"
+        ],
+        "material": [
+          "ta"
+        ]
+      },
+      "calibration_loss": 0.28877314814814814,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": 0.0,
+      "halfwidth": 0.011055703850377175,
+      "counts": {
+        "hole": 19,
+        "material": 1
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "td"
+        ],
+        "material": [
+          "ta"
+        ]
+      },
+      "calibration_loss": 0.36388888888888893,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "td": {
+    "measured": {
+      "threshold": 0.050199140000081854,
+      "halfwidth": 0.03880470835381886,
+      "counts": {
+        "hole": 85,
+        "material": 7
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.32296580188679247,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.011046451047151518,
+      "halfwidth": 0.004821435209416781,
+      "counts": {
+        "hole": 27,
+        "material": 2
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.19444444444444445,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "solid_disc": {
+    "measured": {
+      "threshold": 0.050199140000081854,
+      "halfwidth": 0.04032167146601795,
+      "counts": {
+        "hole": 112,
+        "material": 7
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.33259448520847895,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.011046451047151518,
+      "halfwidth": 0.005407780675516794,
+      "counts": {
+        "hole": 37,
+        "material": 2
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.2796296296296296,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "all_teaching": {
+    "measured": {
+      "threshold": 0.050199140000081854,
+      "halfwidth": 0.04032167146601795,
+      "counts": {
+        "hole": 112,
+        "material": 7
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.33259448520847895,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.011046451047151518,
+      "halfwidth": 0.005407780675516794,
+      "counts": {
+        "hole": 37,
+        "material": 2
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.2796296296296296,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  }
+}

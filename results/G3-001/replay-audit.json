@@ -1,0 +1,24 @@
+{
+  "cases": 2835,
+  "events": {
+    "finite_residuals": 18450,
+    "initial_read": 2835,
+    "choice_committed": 1908,
+    "extra_read": 1908,
+    "candidate_decisions": 9225
+  },
+  "kernel": {
+    "capture": {
+      "ordered_measured_preads": 7623,
+      "extra_with_prior_journal": 0
+    },
+    "replay": {
+      "ordered_measured_preads": 344943,
+      "extra_with_prior_journal": 1908
+    }
+  },
+  "zero_exposure": 927,
+  "ledger_clock_reversals": [],
+  "choice_sha256": "be1776ead190d552c5fc089a03bf1d650617a3d3209047cfcd1077316bf985b4",
+  "measurement_sha256": "008aadebc8b9e61e734fab3e61654ff57d9c8a8c564d1908b9b5c13c93eaceee"
+}

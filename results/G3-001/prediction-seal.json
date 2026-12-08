@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "scoring-source-lock.json": "e47f8339efe3ead215e3724ad4a0e2f27f3cdd6f78a8c4b0aa9d4ddcafc967c7",
+    "ingest.json": "301ec998b3d5b9b8bb085b9e5d066fcc5aef323895d402ada69e17f23472dc99",
+    "initial-seal.json": "b73987c3581a3912e0d22d2a413c1ac089c20f641cba372d57c531e203ef0c76",
+    "choice-seal.json": "be1776ead190d552c5fc089a03bf1d650617a3d3209047cfcd1077316bf985b4",
+    "measurement-seal.json": "008aadebc8b9e61e734fab3e61654ff57d9c8a8c564d1908b9b5c13c93eaceee"
+  },
+  "decisions_sha256": "97a321dac029140617fe8f319839ded38a6e01b5fe3c61bcd2a19153aedbc8d4",
+  "draft_sha256": "82260e932729aae035d2c1e71685e5d6d99ade8877526f5ddcdc97ffc148b2f0",
+  "cases": 2835,
+  "candidate_decisions": 9225
+}

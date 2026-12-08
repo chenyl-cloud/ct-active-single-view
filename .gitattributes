@@ -1,0 +1,3 @@
+# Preserve release checksums across operating systems.
+* -text
+*.png binary

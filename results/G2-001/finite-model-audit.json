@@ -1,0 +1,30 @@
+{
+  "first_example": "ta-000",
+  "counts": {
+    "valid_location_class_fits": 516,
+    "feasible_intervals": 486,
+    "multi_curves_checked": 81,
+    "multi_angle_scores_checked": 1134,
+    "independent_bvls_fits": 20160
+  },
+  "max_old_rms_abs_error": 1.0408340855860843e-17,
+  "max_single_curve_abs_error": 0.0,
+  "max_multi_curve_abs_error": 1.5543122344752192e-15,
+  "certified_separation_lower_bound": 0.0,
+  "scope": "finite enumerated locations and one bounded annular coefficient per class; no continuous certificate",
+  "negative_control": {
+    "angles": 19,
+    "range_deg": [
+      0,
+      270
+    ],
+    "angle_step": 15,
+    "background_radius_mm": 35.0,
+    "hole_radius_mm": 3.0,
+    "rms_difference": 0.043326581536500645,
+    "angle_range_rms": 0.0,
+    "all_tied": true,
+    "additional_measurements": 0
+  },
+  "seconds": 13.77039757500097
+}

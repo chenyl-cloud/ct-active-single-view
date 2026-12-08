@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-06T10:31:28.127990+00:00",
+  "prediction_seal_sha256": "eec949a637bc80f1100f111ffb99fc75acb4689642523d95a58f73c8facdcf3a",
+  "reference_start_sha256": "9425f28633e032df4405d3032b673c25c929e546b130c148b254cf2c72c82825",
+  "evaluation": {
+    "candidate-results.tsv": "56148e7c41a587f14e43e37aeb23acbbf3c20f962028d2aaa640faa452e3981a",
+    "cases.json": "025e457ee2cfbb32085ffb2b7bfe98631812792ac586687bee20f4a5d36e11ff",
+    "eligible-top1.tsv": "c0a8fadaf2fad52fd34e5337c40c48aaa7ff0ff43d9b1d669a77c8313d7df065",
+    "metrics.tsv": "9568d98deaee825ead49de1a6fa8a9e25c16d0275d55602d023d46ae22a6bfbc",
+    "offset-effects.tsv": "0abfdd7c67332fbdb87084c30fcb11a252bc78c0c8b2026ffef75f1996d216aa",
+    "offset-pairs.tsv": "73c5b456d416c8b79b03896397dca97716c3919289b17da8f95c928f87e2384b",
+    "paired-bootstrap.tsv": "887d5a76e7ca99e2e423439cbb4cdc302a09433aca90221d605f5ee83d212570",
+    "proposal-coverage.tsv": "48d5cadb2825cd22226a4e92e7a444bae7b58abb20a9ab4ef3553739e3881e34",
+    "reference-audit.json": "13c443499978644eee2d22a93e5a34381278be688465d3c93259a19a0a07476b",
+    "strata.tsv": "559c5837d29dea0e4182e6bd768559efe13e04dcd1554217095c997084fa12b5",
+    "summary.json": "3c813377d9a299842976e8d0c74a3b30cd930340d28deacad50fbd8a6849d8d0",
+    "thresholds.json": "7e8ae23b3622c5cdec9281c32bd603f050222c84f0b34da5ba3808d57c528a98",
+    "whole-disc.tsv": "0b54249fa60a6cd9859a86efb05716fad257ba2d17574fe66b703ad1561ba40c"
+  },
+  "references": 21,
+  "cases": 2835,
+  "candidates": 9225
+}

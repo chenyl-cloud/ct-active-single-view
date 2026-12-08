@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-06T10:06:59.186360+00:00",
+  "sources": {
+    "g3/score.py": "5057cbcd9705ca07f73ed46ee7f7741acc625c0d1b2ec77871cccb5eaee8ca05",
+    "g2/design.json": "c1122dab1aaf2e64b238289b0a85ad030fac2a438f907f6bdf304720d1f17388",
+    "g2/scoring-rules.md": "c13a7474e766c29b4665206a9d018361b89c95ac244f5c475a58c5266aac62ad",
+    "g2/common.py": "aefd089ceaa64c3b3c79fdbe22df4cb4f2794ae1544cb7be1fff23eab8d21278",
+    "g2/score.py": "96946642c2c6004ddf54e0c0e71a0ff5484e84dafe70f75c788d314255c7adc9",
+    "g2/statistics.py": "ab1916e04e205848fca94b7ae7ad7207d87ffbcda90381ad6f194bfa1a0e2c4d"
+  },
+  "freeze_sha256": "82260e932729aae035d2c1e71685e5d6d99ade8877526f5ddcdc97ffc148b2f0",
+  "g2_receipt_sha256": "5c17d4b8fef7763778ddd5cd3b00c56a03f9acc3dc10f411afbd5df385b36e1c",
+  "previous": "315ac30b069aac9ecfed6e87641797a0a0207afb2d55de50e1a888b0b5f47b17",
+  "change": "Verified archive central directory: bind official full reference htc2022_{disc}_recon_fbp_seg.mat. Limited member explicitly excluded; classification and statistics unchanged."
+}

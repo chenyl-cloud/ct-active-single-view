@@ -1,0 +1,414 @@
+{
+  "version": "v1.4.0",
+  "doi": "10.5281/zenodo.8041800",
+  "source": "https://zenodo.org/records/8041800/files/htc2022_test_data.zip?download=1",
+  "license": "CC BY 4.0",
+  "archive_path": "data/raw/holdout/htc2022_test_data.zip",
+  "archive_md5": "d3ec3cac33ee3872329a466b19ae8146",
+  "archive_sha256": "8a19e3ef853a96d21bdf411e4846012218a7258bc5260fc8cf5aa908f395f9bf",
+  "archive_bytes": 109762897,
+  "measurement_members_decoded": 21,
+  "reference_members_decoded": 0,
+  "image_members_decoded": 0,
+  "discs": {
+    "01a": {
+      "measurement_member": "htc2022_01a_full.mat",
+      "reference_member": "htc2022_01a_recon_fbp_seg.mat",
+      "sha256_mat": "603782bd4ee1e2f57cebb9d38d08299147f46d5205ac77cacd1529026718bac5",
+      "sha256_rows": "2ea19d4693baf4a9b6cda26f1d281c59bf1ca3a4a049cc6a7ffa9688da6f82f0",
+      "sha256_metadata": "5277ca32525a0c6879e4595a7afd7c2acd8f36a3dc492f0ec7b102832925b746",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "01b": {
+      "measurement_member": "htc2022_01b_full.mat",
+      "reference_member": "htc2022_01b_recon_fbp_seg.mat",
+      "sha256_mat": "4491065808b9204c66be7dc0e03f93a1ab96a8a221ae79747033bb3d7e3632df",
+      "sha256_rows": "e2d2212d7674e6b25fded6021f17227c32a424ebc31ad3c5e1e368fa4a322616",
+      "sha256_metadata": "1964c55db8e862017a2050de1fc10727ac545e8dd6f3e1a8e1d3febd8fb35984",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "01c": {
+      "measurement_member": "htc2022_01c_full.mat",
+      "reference_member": "htc2022_01c_recon_fbp_seg.mat",
+      "sha256_mat": "de1ec6fe7e7ceee2a16ae199dc5d5b70b215100cdfe380a912c11685e7ea580c",
+      "sha256_rows": "b30ceb7d063ee1010ce85337d0240cee916930b4f8cc0b9698bc6d7a6761af90",
+      "sha256_metadata": "dd37dad138395613838b68fa3f347be996fe3cd1cad989c64099bc400041726b",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "02a": {
+      "measurement_member": "htc2022_02a_full.mat",
+      "reference_member": "htc2022_02a_recon_fbp_seg.mat",
+      "sha256_mat": "a014eef3e466fcc61f345865137b6e6f546eb689aa517db454dccb638ca6cfc9",
+      "sha256_rows": "d02c546499b4c9d8c696014869f6bbc46b9d941d13848a562827a75032e74cab",
+      "sha256_metadata": "b18ba74c729ce84e6200d7b6573f20938e57ade6b33b76a2092ce8825ff22c04",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "02b": {
+      "measurement_member": "htc2022_02b_full.mat",
+      "reference_member": "htc2022_02b_recon_fbp_seg.mat",
+      "sha256_mat": "a71a5c3b24dc242839b146462f3a5fa90627de347f605075e6aeb125a7350202",
+      "sha256_rows": "7ca453318d1f7c0030a9daf8d132ab0b701d4132ead448c437d0c91cf365b964",
+      "sha256_metadata": "4eeb83b68402e6a22731cf1a89a1052b34ed495e34ea5c96309055d342b72842",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "02c": {
+      "measurement_member": "htc2022_02c_full.mat",
+      "reference_member": "htc2022_02c_recon_fbp_seg.mat",
+      "sha256_mat": "c23a53f94da3da2fbc4f6a8d1437b7070cd656351f8ed50bd3e5cdc06a418aad",
+      "sha256_rows": "cda55db91a0ca7bd7892c13caaa1b936e3a937963cde1c6b9aa93b4ffdbc57f5",
+      "sha256_metadata": "df5232e6a9271a979efb52e08674881ff80c947cf6634892cd30b1b7aeea6f82",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "03a": {
+      "measurement_member": "htc2022_03a_full.mat",
+      "reference_member": "htc2022_03a_recon_fbp_seg.mat",
+      "sha256_mat": "b815c5f1e28225eb1cd18f43eee84c9fc81eea519d32886988b0d9fbf4a50235",
+      "sha256_rows": "1890443bd41ee2a96e79d6a86f0aac650412f2eea5b4f70c3054095486b1e200",
+      "sha256_metadata": "cc1e83dfe21b5382293a0f4fa3117cc6914f8495e343af5a7ad4f8881f81bc1a",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "03b": {
+      "measurement_member": "htc2022_03b_full.mat",
+      "reference_member": "htc2022_03b_recon_fbp_seg.mat",
+      "sha256_mat": "b0cd435ae687746603f9540cb092dd40b8ca0cb22678d36034a38227a4e73a39",
+      "sha256_rows": "178c7d05985650ed336ce779ece97efe6400d78cdce846843ee2871dcbacea6c",
+      "sha256_metadata": "4cc8e79015ed31948d7ec7fd03755561f86378fd390e007cc3eeaa4ab4287dee",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "03c": {
+      "measurement_member": "htc2022_03c_full.mat",
+      "reference_member": "htc2022_03c_recon_fbp_seg.mat",
+      "sha256_mat": "3b1a107964d1c194f0431f7d1f97299552c1191e2703fdca6d105b69d310c1a1",
+      "sha256_rows": "0f8aef50c9c9f592180a157790f7bb215d780b58b095080dcb0c545c96c6ecf4",
+      "sha256_metadata": "3f05c8573a0a981e362fd738f6ae071566a51e57df99290b8a7bf16da7495d3c",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "04a": {
+      "measurement_member": "htc2022_04a_full.mat",
+      "reference_member": "htc2022_04a_recon_fbp_seg.mat",
+      "sha256_mat": "150dba1ab4122451269247e5c560bc016c79cd9f2666ffdcc10145bf9898b47d",
+      "sha256_rows": "e1ca50a031682caa323f0890ece08d87377023d74f749828352ac4ac98e7a9c1",
+      "sha256_metadata": "c70eb259b00b6a08d7de48817e933d7e5e460c0edcec3c28cda3d139358f153f",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "04b": {
+      "measurement_member": "htc2022_04b_full.mat",
+      "reference_member": "htc2022_04b_recon_fbp_seg.mat",
+      "sha256_mat": "9a3481e19b74cf2e559108be63bc6703766dcc2072ceb54f15a0721cc7211d33",
+      "sha256_rows": "57b8b491bfb3c43f9b8adfcf30d510d30a2a60702aa42dfb79dc80489ed80e99",
+      "sha256_metadata": "f181f8488786a8a51b8869f6932442741fbb94d34b14910a996fc02f80384838",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "04c": {
+      "measurement_member": "htc2022_04c_full.mat",
+      "reference_member": "htc2022_04c_recon_fbp_seg.mat",
+      "sha256_mat": "d9723d60a5f66edcbc41999cef3be2a97b1e3acabc65d648c1b8db29cecab4cc",
+      "sha256_rows": "6bfb39c5ca3a7b76d9d64bcc6a7a2f786405c9e585f240da3ba3b534eb5a9aa2",
+      "sha256_metadata": "702b535d227eefa03995a8b8ee2d27abfee354811e64cd0cf95898d9e03a6ee5",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "05a": {
+      "measurement_member": "htc2022_05a_full.mat",
+      "reference_member": "htc2022_05a_recon_fbp_seg.mat",
+      "sha256_mat": "59bdb26262cdbc1c1b867a7e1f7b19524da9416cff8366eac4bfac3a2cc393e9",
+      "sha256_rows": "6e3fa9b57365ec07d99a080f6e7ebf7745a2cb32baade2349fece1f349b4983c",
+      "sha256_metadata": "b84f7e1f54fa368b5e98a46554ef738f3903799fc29369683a919fbd0d490ca7",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "05b": {
+      "measurement_member": "htc2022_05b_full.mat",
+      "reference_member": "htc2022_05b_recon_fbp_seg.mat",
+      "sha256_mat": "0512c874aeb3fce5dcf6ef5f851b077fe82861c0eef19c6b2fd70bee8c8739bf",
+      "sha256_rows": "5ba73b53dfe26cb47c9390a9dd3e5107b0ea7b585e86eea4e4d0c254ddb12906",
+      "sha256_metadata": "4d10d85bf11e983a7843166054a6d48afeba44ced9c0cf79952ca1b14dd5fbb6",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "05c": {
+      "measurement_member": "htc2022_05c_full.mat",
+      "reference_member": "htc2022_05c_recon_fbp_seg.mat",
+      "sha256_mat": "d2ed4b85ac1d75824056e83ef4256fb69bf6808df6680a340205dba945b274fc",
+      "sha256_rows": "abf7e4346db82ba22208d84c839e01ae3341fb85c8b8f85bc24368feb80b54d7",
+      "sha256_metadata": "6db991b9b7367739bc11e2395df40bb5e8037e7b17979178d68706f7d0781aec",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "06a": {
+      "measurement_member": "htc2022_06a_full.mat",
+      "reference_member": "htc2022_06a_recon_fbp_seg.mat",
+      "sha256_mat": "854f8bd649523caabaf32c25802bb974a3beea8c0e7cd1c9323b2af6054fbe32",
+      "sha256_rows": "185d01d696beb845a37a93321142e60a4d534e6120b4bf932e23fa82a9cd246d",
+      "sha256_metadata": "35cabbd851ca179dae0b540db17a951a41c90041ba9ba1e7299afc30f791eea1",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "06b": {
+      "measurement_member": "htc2022_06b_full.mat",
+      "reference_member": "htc2022_06b_recon_fbp_seg.mat",
+      "sha256_mat": "a900b435728668a53b290d97537744a160daf05247cb58dd581ba5ccba472397",
+      "sha256_rows": "f8dec76b48bc45dd45bd87a6cc7295385c28697a943b91e98f21cba772d6b1a1",
+      "sha256_metadata": "c0000365a2a4220187b0102a10b3c9cb3a89f1ac0b4a62a8e9c66483382f932b",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "06c": {
+      "measurement_member": "htc2022_06c_full.mat",
+      "reference_member": "htc2022_06c_recon_fbp_seg.mat",
+      "sha256_mat": "5acd924c93d1df7b41ab2d2b36f3b47c7c48b0326a59311e798d41dde3a3ffd9",
+      "sha256_rows": "a2bbc428f747e82bf9584d34c70a8d22786ec198fd7edbf88228c5abdb16031c",
+      "sha256_metadata": "a59ebaa87f4b76628204e487076b50b8355bd91d6466bad65365df8e032a61d9",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "07a": {
+      "measurement_member": "htc2022_07a_full.mat",
+      "reference_member": "htc2022_07a_recon_fbp_seg.mat",
+      "sha256_mat": "c7a31a94a1553cf98a5059e069119e7845b7412ded7de88b423ce4ba337f73ff",
+      "sha256_rows": "3129d1368bd7184c5b0cc4325f013f3e8a5f95da0e79cc6c21b9e59a9893adc1",
+      "sha256_metadata": "1631c559bbb2d0b44f596dbdc7a7f5d33a306883f068b8a7deea1de6c795b4e6",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "07b": {
+      "measurement_member": "htc2022_07b_full.mat",
+      "reference_member": "htc2022_07b_recon_fbp_seg.mat",
+      "sha256_mat": "0c1cc6e79d06a490f873a83fb37d9b24666f751b17b1caab801b424ffdf6d705",
+      "sha256_rows": "c2fd2bc9d82161760a53ab7afeaf546287ccdc1cdfac479c794bbd5843ee0105",
+      "sha256_metadata": "b4b83590c806cd9be7cb382de496daec70c9239d26edf5216423b3088bd6871d",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    },
+    "07c": {
+      "measurement_member": "htc2022_07c_full.mat",
+      "reference_member": "htc2022_07c_recon_fbp_seg.mat",
+      "sha256_mat": "fb442d486c75892523a2806bd808ecc59cec57095ae3534852787ff35eb6d19c",
+      "sha256_rows": "fcb08aa648d49d9a19d4a80d9792ad119682df7e78e93e62690c5ac46d539164",
+      "sha256_metadata": "cbea32096cefe3c68320e0f5708275f2708c64842e549afdbb7e67122f81cc2e",
+      "shape": [
+        721,
+        560
+      ],
+      "source_mm": [
+        410.66,
+        553.74
+      ],
+      "pitch_mm": [
+        0.2,
+        0.1483223173330444
+      ]
+    }
+  }
+}

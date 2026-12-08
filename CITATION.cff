@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: Please cite this software and the HTC2022 dataset when using these materials.
+title: Single-view supplemental industrial CT
+type: software
+authors:
+  - name: ct-active-single-view contributors
+version: "1.0.2"
+date-released: "2026-12-08"
+repository-code: https://github.com/chenyl-cloud/ct-active-single-view
+url: "https://github.com/chenyl-cloud/ct-active-single-view/releases/tag/v1.0.2"
+license: MIT
+references:
+  - type: data
+    title: Helsinki Tomography Challenge 2022 (HTC2022) open tomographic dataset
+    version: "1.4.0"
+    year: 2023
+    authors:
+      - given-names: Alexander
+        family-names: Meaney
+      - given-names: Fernando
+        family-names: Silva de Moura
+      - given-names: Markus
+        family-names: Juvonen
+      - given-names: Samuli
+        family-names: Siltanen
+    doi: 10.5281/zenodo.8041800
+    url: https://doi.org/10.5281/zenodo.8041800
+contact:
+  - name: "chenyl-cloud"
+    website: "https://github.com/chenyl-cloud"

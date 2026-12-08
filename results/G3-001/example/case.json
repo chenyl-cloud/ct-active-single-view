@@ -1,0 +1,40 @@
+{
+  "case": "01a-000-nominal-multi",
+  "disc": "01a",
+  "start": 0,
+  "candidate": 1,
+  "choose": "first fixed ambiguous top-1 in predeclared disc/start order; nominal multi-position policy",
+  "angle": 135.0,
+  "index": 270,
+  "single_angle": 135.0,
+  "initial_span": 60,
+  "core_xy_mm": [
+    3.7080579333261103,
+    -4.301347202658288
+  ],
+  "core_radius_mm": 0.6986036490342014,
+  "candidate_diameter_mm": 3.682003883666613,
+  "pixel_mm": 0.2966446346660888,
+  "mu_per_mm": 0.03290350418979079,
+  "sigma": 0.008003304921276861,
+  "old_rms_plus_minus": [
+    0.019577182522934267,
+    0.0193997253987566
+  ],
+  "old_tolerance": 0.027848107915093494,
+  "rho_plus": 12.347362238551307,
+  "rho_minus": 12.432308613204823,
+  "difference": 0.08494637465351573,
+  "threshold": 0.050199140000081854,
+  "halfwidth": 0.04032167146601795,
+  "top_truth": "hole",
+  "top_prediction": "uncertain",
+  "raw_row_sha256": "d321795cbc60dd6009b38e0b3c997370d08f782439c399afcd963fcbf84db30c",
+  "whole_disc_matches": [
+    {
+      "candidate": 3,
+      "hole": 4,
+      "iou": 0.5007194244604316
+    }
+  ]
+}

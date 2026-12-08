@@ -1,0 +1,68 @@
+{
+  "verified_score_files": 13,
+  "independent_match_optima": 675,
+  "eligible_top1_rows": 360,
+  "common_top1_rows": 290,
+  "teaching_reference_files": {
+    "scoring": [
+      "data/raw/scoring/htc2022_solid_disc_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_ta_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_tb_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_tc_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_td_full_recon_fbp_seg.mat"
+    ],
+    "rescoring": [
+      "data/raw/scoring/htc2022_solid_disc_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_ta_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_tb_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_tc_full_recon_fbp_seg.mat",
+      "data/raw/scoring/htc2022_td_full_recon_fbp_seg.mat"
+    ]
+  },
+  "reference_start_utc": "2026-12-06T09:20:53.021239+00:00",
+  "reference_holes": {
+    "ta": 8,
+    "tb": 12,
+    "tc": 10,
+    "td": 4,
+    "solid_disc": 0
+  },
+  "unique_fixed_core_labels": {
+    "hole": 37,
+    "uncertain": 3,
+    "material": 2
+  },
+  "unique_fixed_core_fit": {
+    "ambiguous": 42
+  },
+  "no_candidate_replays": {
+    "tb": 135,
+    "solid_disc": 135
+  },
+  "policy_measured": {
+    "gap": 81,
+    "tangent": 81,
+    "single": 81,
+    "multi": 81
+  },
+  "fallback": [
+    {
+      "strategy": "single",
+      "reason": "infeasible_pair",
+      "cases": 9
+    }
+  ],
+  "undefined_expected_separation": {
+    "gap": 9,
+    "tangent": 9,
+    "single": 9
+  },
+  "wall_clock_reversals": 1,
+  "definite_top1_reference_counts_nominal": {
+    "hole": 8,
+    "material": 0
+  },
+  "missing_nominal_top1_reference_classes": [
+    "material"
+  ]
+}

@@ -1,0 +1,15 @@
+/data/
+/runs/
+/.venv/
+/venv/
+/.cache/
+__pycache__/
+*.py[cod]
+*.strace
+*.strace.gz
+*.f64
+*.npz
+*.sqlite
+*.sqlite-*
+.env
+.env.*

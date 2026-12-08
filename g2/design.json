@@ -1,0 +1,114 @@
+{
+  "discs": [
+    "ta",
+    "tb",
+    "tc",
+    "td",
+    "solid_disc"
+  ],
+  "starts_deg": [
+    0,
+    90,
+    180
+  ],
+  "initial_span": 60,
+  "reach_deg": [
+    0,
+    270
+  ],
+  "new_grid_deg": 15,
+  "n": 256,
+  "mu": 0.03290350418979079,
+  "mu_cap_ratio": 1.45,
+  "sirt_rows_stride": 4,
+  "sirt_steps": 30,
+  "sirt_relaxation": 1.4,
+  "feature_smoothing_mm": 0.45,
+  "feature_threshold_mu": 0.74,
+  "interior_margin_mm": 0.85,
+  "min_area_mm2": 2.5,
+  "max_area_mm2": 550,
+  "round_ratio": 1.35,
+  "edge_gap_mm": 4,
+  "sigma_clip": [
+    0.005,
+    0.04
+  ],
+  "tol_sigma": 2.5,
+  "hole_mu": 0.1,
+  "material_mu": 0.95,
+  "annulus_scale": 0.45,
+  "offsets": {
+    "nominal": [
+      0,
+      0
+    ],
+    "major_p_quarter": [
+      1,
+      0
+    ],
+    "major_m_quarter": [
+      -1,
+      0
+    ],
+    "cross_p_quarter": [
+      0,
+      1
+    ],
+    "cross_m_quarter": [
+      0,
+      -1
+    ],
+    "major_p_half": [
+      2,
+      0
+    ],
+    "major_m_half": [
+      -2,
+      0
+    ],
+    "cross_p_half": [
+      0,
+      2
+    ],
+    "cross_m_half": [
+      0,
+      -2
+    ]
+  },
+  "location_family": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "strategies": [
+    "gap",
+    "tangent",
+    "single",
+    "multi",
+    "zero"
+  ],
+  "tie_atol": 1e-10,
+  "reference_overlap": 0.5,
+  "matching_iou": 0.2,
+  "uncertain_quantile": 0.1,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261206
+}

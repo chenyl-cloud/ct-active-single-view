@@ -1,0 +1,191 @@
+{
+  "status": "Teaching-set calibration record",
+  "selection_sources": {
+    "g2/common.py": "aefd089ceaa64c3b3c79fdbe22df4cb4f2794ae1544cb7be1fff23eab8d21278",
+    "g2/design.json": "c1122dab1aaf2e64b238289b0a85ad030fac2a438f907f6bdf304720d1f17388",
+    "g2/capture.py": "3a3ba52a6359a7ea766fcb78710a898c09d91adbe508e2cd88b9616016ee8196",
+    "g2/features.py": "bdcae6e7aacb5ece5740fcf4fc8981d33586b60ef1019ca8006856fc16370c9d",
+    "g2/hypotheses.py": "f7083f4bc10aefc4e9fef3f2aa8beb34f10b1bb4d4957ea88d22b6e00ca9389a",
+    "g2/select.py": "c3afdf8b299b90dd518ad2637da8e80b94f9d6236da76f567000f3f43c9d97b1"
+  },
+  "selection_seal_sha256": "ff40ff8a5aa7bee96123c38b5978cd4ccfc8179d46aec6329f0185ed6796c151",
+  "g1_implementation": {
+    "g1/fan.py": "069f620eadbe313c0b35f220e52d98ebc6ca66e027affed7edf06fcd9bb693ca",
+    "g1/replay.py": "be19cbc3c6f317bf318143b7a1b88b7be88eb98789f081fee893cb386379f2a0",
+    "g1/acquire.py": "f3febaa7fb379d9a962cd5f3d40aa2f7a64d25019a83a1b7a8a5e6ec95d8e311"
+  },
+  "design": {
+    "discs": [
+      "ta",
+      "tb",
+      "tc",
+      "td",
+      "solid_disc"
+    ],
+    "starts_deg": [
+      0,
+      90,
+      180
+    ],
+    "initial_span": 60,
+    "reach_deg": [
+      0,
+      270
+    ],
+    "new_grid_deg": 15,
+    "n": 256,
+    "mu": 0.03290350418979079,
+    "mu_cap_ratio": 1.45,
+    "sirt_rows_stride": 4,
+    "sirt_steps": 30,
+    "sirt_relaxation": 1.4,
+    "feature_smoothing_mm": 0.45,
+    "feature_threshold_mu": 0.74,
+    "interior_margin_mm": 0.85,
+    "min_area_mm2": 2.5,
+    "max_area_mm2": 550,
+    "round_ratio": 1.35,
+    "edge_gap_mm": 4,
+    "sigma_clip": [
+      0.005,
+      0.04
+    ],
+    "tol_sigma": 2.5,
+    "hole_mu": 0.1,
+    "material_mu": 0.95,
+    "annulus_scale": 0.45,
+    "offsets": {
+      "nominal": [
+        0,
+        0
+      ],
+      "major_p_quarter": [
+        1,
+        0
+      ],
+      "major_m_quarter": [
+        -1,
+        0
+      ],
+      "cross_p_quarter": [
+        0,
+        1
+      ],
+      "cross_m_quarter": [
+        0,
+        -1
+      ],
+      "major_p_half": [
+        2,
+        0
+      ],
+      "major_m_half": [
+        -2,
+        0
+      ],
+      "cross_p_half": [
+        0,
+        2
+      ],
+      "cross_m_half": [
+        0,
+        -2
+      ]
+    },
+    "location_family": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "strategies": [
+      "gap",
+      "tangent",
+      "single",
+      "multi",
+      "zero"
+    ],
+    "tie_atol": 1e-10,
+    "reference_overlap": 0.5,
+    "matching_iou": 0.2,
+    "uncertain_quantile": 0.1,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261206
+  },
+  "scoring_code_sha256": {
+    "design.json": "c1122dab1aaf2e64b238289b0a85ad030fac2a438f907f6bdf304720d1f17388",
+    "scoring-rules.md": "5073308a6921d655574288d66fa354c4c94a18a57d518e2dc1a3fb8ee3ff0a66",
+    "common.py": "aefd089ceaa64c3b3c79fdbe22df4cb4f2794ae1544cb7be1fff23eab8d21278",
+    "score.py": "96946642c2c6004ddf54e0c0e71a0ff5484e84dafe70f75c788d314255c7adc9",
+    "statistics.py": "ab1916e04e205848fca94b7ae7ad7207d87ffbcda90381ad6f194bfa1a0e2c4d"
+  },
+  "measurement_seal_sha256": "43cb7f90a370055fcf29637dfda823ec120424f31d7f2d356b98cfb54a23f77f",
+  "parameters_all_five": {
+    "measured": {
+      "threshold": 0.050199140000081854,
+      "halfwidth": 0.04032167146601795,
+      "counts": {
+        "hole": 112,
+        "material": 7
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.33259448520847895,
+      "procedure": "other_disc_macro_balanced_error"
+    },
+    "zero": {
+      "threshold": -0.011046451047151518,
+      "halfwidth": 0.005407780675516794,
+      "counts": {
+        "hole": 37,
+        "material": 2
+      },
+      "class_discs": {
+        "hole": [
+          "ta",
+          "tc",
+          "td"
+        ],
+        "material": [
+          "ta",
+          "tc"
+        ]
+      },
+      "calibration_loss": 0.2796296296296296,
+      "procedure": "other_disc_macro_balanced_error"
+    }
+  },
+  "threshold_evaluation": "leave one disc out; fixed thresholds shared among all measured policies; zero calibrated separately",
+  "candidate_failure": "retain empty proposals in each whole-disc replay",
+  "selector_failure": "single or multi absent/tied score falls back to maximum gap; keep original policy identity",
+  "classification_failure": "one old feasible class fixes initial decision; empty classes or in-band score abstain",
+  "matching": "all enclosed 8-connected holes; IoU>=0.20; maximize cardinality then IoU; each replay separate",
+  "primary": "shared initially ambiguous top-1, definite reference, five-way common decisions; disc macro mean of two class error rates",
+  "finite_model_bounds": "enumerated 2-D location set; one bounded annular coefficient; numerical feasible upper and conservative zero lower",
+  "holdout_accessed": false
+}

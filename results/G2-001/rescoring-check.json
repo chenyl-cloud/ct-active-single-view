@@ -1,0 +1,19 @@
+{
+  "same_bytes": {
+    "paired-bootstrap.tsv": "65f05e13f79070a24b7a8a0b287205800cd948e6e6c20e04ddb27bd3c420c4e4",
+    "reference-audit.json": "aad033663c66030388b5281ffab75582803c700c05675385806e8c8fa3ff007a",
+    "cases.json": "877e59c4f10f77ad496d9f3f379c59859cec9cd7c2cc39cda0694dd8629218c5",
+    "proposal-coverage.tsv": "188f2fe81459fd459c8ccce3829da3fba7227650bae35cb8b274748cb88603f4",
+    "offset-pairs.tsv": "0182c2c9dd15f721d90251dd449157269be4d6d762fdf388639fb0012a8997ee",
+    "strata.tsv": "082171902dd299760dae685cb5bfe10f6851db5194dc34b448b0ddc3f2241240",
+    "whole-disc.tsv": "a19fc27964623c53e7f9a7d383a0faf38ce06ba16ee78fdad0dfe3b5e2aebc96",
+    "thresholds.json": "068adf1249914c18546ea2e72041e3f69e0d9ef749c44e424a14c559830bb8c1",
+    "summary.json": "729160052c0c2ac2d97b31aaa6726802b08b36fb132cd366d4837569f620aeda",
+    "offset-effects.tsv": "226aadc2473d25acd99409c3fef657c22590d3c305eb783d2e823aada6aced23",
+    "candidate-results.tsv": "c8702ff237a5b41ae47886ec6ccf01b95e279a5cfbfedc1de20a4a3d5976e0d1",
+    "threshold-training.tsv": "54f003af86ff75e8d1487e00b165ae45104570e7d6fad1fa4b93467e0056172e",
+    "metrics.tsv": "0e5ea1a911ccd6e968a5c57079c55a819da667c1b2d750ae95c4f8f03b456d67"
+  },
+  "output_files": 13,
+  "source_lock_sha256": "a9a1909731a3d80e1950818ca17ba2f8d83ed8f9cd5966f5646fe348f2e1438f"
+}

@@ -1,0 +1,50 @@
+{
+  "choice_seal": "ff40ff8a5aa7bee96123c38b5978cd4ccfc8179d46aec6329f0185ed6796c151",
+  "measurement_seal": "43cb7f90a370055fcf29637dfda823ec120424f31d7f2d356b98cfb54a23f77f",
+  "replay_start": "2026-12-06T09:15:26.535063+00:00",
+  "last_extra_utc": "2026-12-06T09:19:03.106596+00:00",
+  "cases": 675,
+  "zero_exposure": 351,
+  "events": {
+    "residuals": 3780,
+    "candidate_rows": 1890,
+    "initial_read": 675,
+    "choice_committed": 324,
+    "extra_read": 324
+  },
+  "kernel_measurement_reads": 81999,
+  "initial_kernel_rows": 81675,
+  "row_bytes": 4480,
+  "full_kernel_sequence_matches": true,
+  "teaching_inputs_opened": [
+    "data/processed/teaching/solid_disc.f64",
+    "data/processed/teaching/solid_disc.json",
+    "data/processed/teaching/ta.f64",
+    "data/processed/teaching/ta.json",
+    "data/processed/teaching/tb.f64",
+    "data/processed/teaching/tb.json",
+    "data/processed/teaching/tc.f64",
+    "data/processed/teaching/tc.json",
+    "data/processed/teaching/td.f64",
+    "data/processed/teaching/td.json"
+  ],
+  "wall_clock_reversals": [
+    {
+      "case": "td-000-cross_m_quarter-gap",
+      "utc": [
+        "2026-12-06T09:18:17.383154+00:00",
+        "2026-12-06T09:18:17.307044+00:00",
+        "2026-12-06T09:18:17.327303+00:00",
+        "2026-12-06T09:18:17.345590+00:00"
+      ],
+      "ledger_seq": [
+        53,
+        54,
+        55
+      ]
+    }
+  ],
+  "worker_landlock_abis": [
+    7
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "score_seal": "c0e719d5979fdd4c6e4b536c999b46f689677a33c07e28196bcd05617408d985",
+  "cases": 2835,
+  "independently_checked_match_cardinalities": 2835,
+  "extra_rows": 1908,
+  "no_candidate_cases": 450,
+  "example": "01a-000-nominal-multi",
+  "holes": {
+    "01a": 4,
+    "01b": 4,
+    "01c": 4,
+    "02a": 4,
+    "02b": 6,
+    "02c": 5,
+    "03a": 8,
+    "03b": 12,
+    "03c": 12,
+    "04a": 6,
+    "04b": 12,
+    "04c": 12,
+    "05a": 10,
+    "05b": 10,
+    "05c": 10,
+    "06a": 10,
+    "06b": 10,
+    "06c": 12,
+    "07a": 10,
+    "07b": 10,
+    "07c": 10
+  },
+  "nominal_top1_references": {
+    "hole": 41,
+    "material": 7,
+    "no_candidate": 10,
+    "uncertain": 5
+  }
+}

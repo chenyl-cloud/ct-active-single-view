@@ -1,0 +1,44 @@
+{
+  "measured": {
+    "threshold": 0.050199140000081854,
+    "halfwidth": 0.04032167146601795,
+    "counts": {
+      "hole": 112,
+      "material": 7
+    },
+    "class_discs": {
+      "hole": [
+        "ta",
+        "tc",
+        "td"
+      ],
+      "material": [
+        "ta",
+        "tc"
+      ]
+    },
+    "calibration_loss": 0.33259448520847895,
+    "procedure": "other_disc_macro_balanced_error"
+  },
+  "zero": {
+    "threshold": -0.011046451047151518,
+    "halfwidth": 0.005407780675516794,
+    "counts": {
+      "hole": 37,
+      "material": 2
+    },
+    "class_discs": {
+      "hole": [
+        "ta",
+        "tc",
+        "td"
+      ],
+      "material": [
+        "ta",
+        "tc"
+      ]
+    },
+    "calibration_loss": 0.2796296296296296,
+    "procedure": "other_disc_macro_balanced_error"
+  }
+}

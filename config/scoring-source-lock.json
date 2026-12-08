@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "g3/score.py": "0d4184c58b286d3cce29048ec5d5c3514a43e895c01bdf0f15efc3bd0d0a1a80",
+    "g2/design.json": "c1122dab1aaf2e64b238289b0a85ad030fac2a438f907f6bdf304720d1f17388",
+    "g2/scoring-rules.md": "5073308a6921d655574288d66fa354c4c94a18a57d518e2dc1a3fb8ee3ff0a66",
+    "g2/common.py": "aefd089ceaa64c3b3c79fdbe22df4cb4f2794ae1544cb7be1fff23eab8d21278",
+    "g2/score.py": "96946642c2c6004ddf54e0c0e71a0ff5484e84dafe70f75c788d314255c7adc9",
+    "g2/statistics.py": "ab1916e04e205848fca94b7ae7ad7207d87ffbcda90381ad6f194bfa1a0e2c4d"
+  },
+  "freeze_sha256": "ffa17773dd07825247c77e465b7fd9bfcfe8fd5e8afe8d0c386f7f31a304d3fe"
+}
